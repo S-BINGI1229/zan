@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <nav class="navbar">
+        <ul class="desktop-menu" >
+         <li><a href=""><img src="img/log2.png" alt=""></a></li>
+        <li><a href="">Home</a></li>
+        <li><a href="">Images</a-9></li>
+        <li><a href="">Videos</a></li>
+        <li><a href="">Register</a></li>
+    </ul>
+
+     <div class="mobile-menu">
+     <div class="harmburger" onclick="openMenu()">
+        <li><img class=""  src="img/log2.png" alt=""></li>
+        <li><img class="harm" src="img/harmburger.jpg"></li>
+    </div>
+
+      <ul class="mobile-links" id="mobilelinks">
+        <li class="close-btn" onclick="closeMenu()"><img src="img/close (1).svg" alt=""></li>
+        <li><a href="" onclick="closeMenu()">Home</a></li>
+        <li><a href="" onclick="closeMenu()" >Images</a></li>
+        <li><a href=""  onclick="closeMenu()">Videos</a></li>
+        <li><a href=""  onclick="closeMenu()">Register</a></li>
+    </ul>
+     </div>
+    </nav>
+   <script>
+    function openMenu(){
+        document.getElementById("mobilelinks").classList.add("show");
+    }
+
+     function closeMenu(){
+        document.getElementById("mobilelinks").classList.remove("show");
+    }
+   </script>
+</body>
+</html>
